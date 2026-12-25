@@ -1,0 +1,61 @@
+name: Publish to PyPI
+
+# 触发时机：打 tag 时发布，按需改成 push / release
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  pypi-publish:
+    name: Upload release to PyPI
+    runs-on: ubuntu-latest
+    # 如果你在 PyPI 表单填了环境名称 pypi，就保留这一行；没配置就删掉
+    environment:
+      name: pypi
+    permissions:
+      # 可信发布核心，不能少
+      id-token: write
+      contents: read
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Verify version matches tag and pyproject
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import tomllib
+
+          about = {}
+          exec(pathlib.Path("scrapydweb/__version__.py").read_text(encoding="utf-8"), about)
+          about_version = about["__version__"]
+          pyproject = tomllib.loads(pathlib.Path("pyproject.toml").read_text(encoding="utf-8"))
+          pyproject_version = pyproject["project"]["version"]
+          tag_version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          versions = {about_version, pyproject_version, tag_version}
+          if len(versions) != 1:
+              raise SystemExit(
+                  f"Version mismatch: __version__.py={about_version}, "
+                  f"pyproject.toml={pyproject_version}, tag={tag_version}"
+              )
+          print(f"Version verified: {about_version}")
+          PY
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Build package
+        run: uv build
+
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
