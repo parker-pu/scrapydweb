@@ -1,0 +1,39 @@
+/Users/parker/code/scrapydweb/scrapydweb/data/history_log/timer_tasks_history.log
+##################################################
+
+[2026-12-25 15:10:25,489] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:10:25,490] WARNING in apscheduler: The main pid is 78555. Kill it manually if you don't want to wait
+[2026-12-25 15:18:59,485] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:18:59,489] WARNING in apscheduler: The main pid is 83663. Kill it manually if you don't want to wait
+[2026-12-25 15:25:53,570] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:25:53,571] WARNING in apscheduler: The main pid is 89977. Kill it manually if you don't want to wait
+[2026-12-25 15:26:20,144] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:26:20,147] WARNING in apscheduler: The main pid is 89977. Kill it manually if you don't want to wait
+[2026-12-25 15:28:43,025] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:28:43,037] WARNING in apscheduler: The main pid is 90571. Kill it manually if you don't want to wait
+[2026-12-25 15:32:21,579] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:32:21,583] WARNING in apscheduler: The main pid is 94631. Kill it manually if you don't want to wait
+[2026-12-25 15:33:20,633] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:33:20,635] WARNING in apscheduler: The main pid is 95467. Kill it manually if you don't want to wait
+[2026-12-25 15:33:59,077] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:33:59,078] WARNING in apscheduler: The main pid is 95978. Kill it manually if you don't want to wait
+[2026-12-25 15:36:19,705] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:36:19,720] WARNING in apscheduler: The main pid is 97642. Kill it manually if you don't want to wait
+[2026-12-25 15:39:10,829] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:39:10,832] WARNING in apscheduler: The main pid is 98753. Kill it manually if you don't want to wait
+[2026-12-25 15:43:11,030] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:43:11,036] WARNING in apscheduler: The main pid is 3180. Kill it manually if you don't want to wait
+[2026-12-25 15:44:57,748] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:44:57,750] WARNING in apscheduler: The main pid is 3779. Kill it manually if you don't want to wait
+[2026-12-25 15:47:27,456] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:47:27,459] WARNING in apscheduler: The main pid is 6139. Kill it manually if you don't want to wait
+[2026-12-25 15:47:50,497] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:47:50,503] WARNING in apscheduler: The main pid is 7031. Kill it manually if you don't want to wait
+[2026-12-25 15:48:43,092] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:48:43,098] WARNING in apscheduler: The main pid is 7596. Kill it manually if you don't want to wait
+[2026-12-25 15:51:46,834] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:51:46,835] WARNING in apscheduler: The main pid is 8863. Kill it manually if you don't want to wait
+[2026-12-25 15:52:57,823] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:52:57,824] WARNING in apscheduler: The main pid is 10572. Kill it manually if you don't want to wait
+[2026-12-25 15:58:23,478] WARNING in apscheduler: Shutting down the scheduler for timer tasks gracefully, wait until all currently executing tasks are finished
+[2026-12-25 15:58:23,481] WARNING in apscheduler: The main pid is 13244. Kill it manually if you don't want to wait

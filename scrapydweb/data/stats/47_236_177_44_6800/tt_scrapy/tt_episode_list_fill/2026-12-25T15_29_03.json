@@ -1,0 +1,79 @@
+{
+    "crawler_engine": {},
+    "crawler_stats": {
+        "json_loads_error": "Expecting value: line 3 column 25 (char 99)",
+        "last_update_time": "2026-12-25 15:29:20",
+        "last_update_timestamp": 1798183760,
+        "source": "log",
+        "stats": "{'elapsed_time_seconds': 10.816260247025639,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 29, 20, 301714, tzinfo=datetime.timezone.utc),\n 'items_per_minute': 0.0,\n 'log_count/INFO': 5,\n 'memusage/max': 137797632,\n 'memusage/startup': 137797632,\n 'responses_per_minute': 0.0,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 29, 9, 485452, tzinfo=datetime.timezone.utc)}"
+    },
+    "datas": [
+        [
+            "2026-12-25 15:29:09",
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "finish_reason": "N/A",
+    "first_log_time": "2026-12-25 15:29:08",
+    "first_log_timestamp": 1798183748,
+    "head": "2026-12-25 15:29:08 [scrapy.addons] INFO: Enabled addons:\n[]\n2026-12-25 15:29:08 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: tt_scrapy)\n2026-12-25 15:29:08 [scrapy.utils.log] INFO: Versions:\n{'lxml': '6.2.1',\n 'libxml2': '2.14.6',\n 'cssselect': '1.6.0',\n 'parsel': '1.12.1',\n 'w3lib': '2.6.0',\n 'Twisted': '26.10.0',\n 'Python': '3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]',\n 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',\n 'cryptography': '51.0.1',\n 'Platform': 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43'}\n2026-12-25 15:29:08 [scrapy.extensions.telnet] INFO: Telnet Password: 069cfccbc7bc7d3a\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled extensions:\n['scrapy.extensions.corestats.CoreStats',\n 'scrapy.extensions.logcount.LogCount',\n 'scrapy.extensions.telnet.TelnetConsole',\n 'scrapy.extensions.memusage.MemoryUsage',\n 'scrapy.extensions.logstats.LogStats',\n 'scrapy.extensions.remote_control.RemoteControl',\n 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']\n2026-12-25 15:29:09 [scrapy.crawler] INFO: Overridden settings:\n{'BOT_NAME': 'tt_scrapy',\n 'CONCURRENT_REQUESTS': 2,\n 'DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS': True,\n 'DOWNLOAD_DELAY': 0.5,\n 'FEED_EXPORT_ENCODING': 'utf-8',\n 'FEED_MODE': 'create',\n 'LOG_FILE': '/opt/code/tt_scrapy/logs/tt_scrapy/tt_episode_list_fill/2026-12-25T15_29_03.log',\n 'LOG_LEVEL': 'INFO',\n 'NEWSPIDER_MODULE': 'tt_scrapy.spiders',\n 'RESPONSE_MAX_ACTIVE_SIZE': 104857600,\n 'RETRY_HTTP_CODES': [500, 502, 503, 504, 408, 429],\n 'RETRY_TIMES': 3,\n 'SPIDER_MODULES': ['tt_scrapy.spiders']}\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled downloader middlewares:\n['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',\n 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',\n 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',\n 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',\n 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',\n 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',\n 'scrapy.downloadermiddlewares.retry.RetryMiddleware',\n 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',\n 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',\n 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',\n 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',\n 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',\n 'scrapy.downloadermiddlewares.stats.DownloaderStats']\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled spider middlewares:\n['scrapy.spidermiddlewares.start.StartSpiderMiddleware',\n 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',\n 'scrapy.spidermiddlewares.referer.RefererMiddleware',\n 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',\n 'scrapy.spidermiddlewares.depth.DepthMiddleware',\n 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled item pipelines:\n['tt_scrapy.pipenlines.pipline_tt_episode_list.TtEpisodeListPipeline']\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: DBPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.open_spider)\n\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: DBPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.close_spider)\n\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: TtEpisodeListPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.process_item)\n\n2026-12-25 15:29:09 [scrapy.core.engine] INFO: Spider opened\n2026-12-25 15:29:09 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)\n2026-12-25 15:29:09 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023\n2026-12-25 15:29:09 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 37917 (job 608407-6035d9eb066a460799ecd50bd9245264)\n2026-12-25 15:29:20 [scrapy.core.engine] INFO: Closing spider (finished)\n2026-12-25 15:29:20 [tt_episode_list_fill] INFO: spider closed, reason=finished\n2026-12-25 15:29:20 [scrapy.statscollectors] INFO: Dumping Scrapy stats:\n{'elapsed_time_seconds': 10.816260247025639,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 29, 20, 301714, tzinfo=datetime.timezone.utc),\n 'items_per_minute': 0.0,\n 'log_count/INFO': 5,\n 'memusage/max': 137797632,\n 'memusage/startup': 137797632,\n 'responses_per_minute': 0.0,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 29, 9, 485452, tzinfo=datetime.timezone.utc)}\n2026-12-25 15:29:20 [scrapy.core.engine] INFO: Spider closed (finished)",
+    "items": 0,
+    "last_update_time": "2026-12-25 15:56:21",
+    "last_update_timestamp": 1798185381,
+    "latest_crawl_timestamp": 0,
+    "latest_log_time": "2026-12-25 15:29:20",
+    "latest_log_timestamp": 1798183760,
+    "latest_matches": {
+        "latest_crawl": "",
+        "latest_duplicate": "",
+        "latest_item": "",
+        "latest_offsite": "",
+        "latest_scrape": "",
+        "latest_stat": "2026-12-25 15:29:09 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)",
+        "resuming_crawl": "",
+        "scrapy_version": "2.20.0",
+        "telnet_console": "127.0.0.1:6023",
+        "telnet_password": "069cfccbc7bc7d3a",
+        "telnet_username": ""
+    },
+    "latest_scrape_timestamp": 0,
+    "log_categories": {
+        "critical_logs": {
+            "count": 0,
+            "details": []
+        },
+        "error_logs": {
+            "count": 0,
+            "details": []
+        },
+        "ignore_logs": {
+            "count": 0,
+            "details": []
+        },
+        "redirect_logs": {
+            "count": 0,
+            "details": []
+        },
+        "retry_logs": {
+            "count": 0,
+            "details": []
+        },
+        "warning_logs": {
+            "count": 3,
+            "details": [
+                "2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: DBPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.open_spider)\n",
+                "2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: DBPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.close_spider)\n",
+                "2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: TtEpisodeListPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.process_item)\n"
+            ]
+        }
+    },
+    "logparser_version": "0.8.4",
+    "pages": 0,
+    "runtime": "0:00:12",
+    "shutdown_reason": "N/A",
+    "status": "ok",
+    "tail": "2026-12-25 15:29:08 [scrapy.addons] INFO: Enabled addons:\n[]\n2026-12-25 15:29:08 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: tt_scrapy)\n2026-12-25 15:29:08 [scrapy.utils.log] INFO: Versions:\n{'lxml': '6.2.1',\n 'libxml2': '2.14.6',\n 'cssselect': '1.6.0',\n 'parsel': '1.12.1',\n 'w3lib': '2.6.0',\n 'Twisted': '26.10.0',\n 'Python': '3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]',\n 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',\n 'cryptography': '51.0.1',\n 'Platform': 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43'}\n2026-12-25 15:29:08 [scrapy.extensions.telnet] INFO: Telnet Password: 069cfccbc7bc7d3a\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled extensions:\n['scrapy.extensions.corestats.CoreStats',\n 'scrapy.extensions.logcount.LogCount',\n 'scrapy.extensions.telnet.TelnetConsole',\n 'scrapy.extensions.memusage.MemoryUsage',\n 'scrapy.extensions.logstats.LogStats',\n 'scrapy.extensions.remote_control.RemoteControl',\n 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']\n2026-12-25 15:29:09 [scrapy.crawler] INFO: Overridden settings:\n{'BOT_NAME': 'tt_scrapy',\n 'CONCURRENT_REQUESTS': 2,\n 'DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS': True,\n 'DOWNLOAD_DELAY': 0.5,\n 'FEED_EXPORT_ENCODING': 'utf-8',\n 'FEED_MODE': 'create',\n 'LOG_FILE': '/opt/code/tt_scrapy/logs/tt_scrapy/tt_episode_list_fill/2026-12-25T15_29_03.log',\n 'LOG_LEVEL': 'INFO',\n 'NEWSPIDER_MODULE': 'tt_scrapy.spiders',\n 'RESPONSE_MAX_ACTIVE_SIZE': 104857600,\n 'RETRY_HTTP_CODES': [500, 502, 503, 504, 408, 429],\n 'RETRY_TIMES': 3,\n 'SPIDER_MODULES': ['tt_scrapy.spiders']}\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled downloader middlewares:\n['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',\n 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',\n 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',\n 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',\n 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',\n 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',\n 'scrapy.downloadermiddlewares.retry.RetryMiddleware',\n 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',\n 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',\n 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',\n 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',\n 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',\n 'scrapy.downloadermiddlewares.stats.DownloaderStats']\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled spider middlewares:\n['scrapy.spidermiddlewares.start.StartSpiderMiddleware',\n 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',\n 'scrapy.spidermiddlewares.referer.RefererMiddleware',\n 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',\n 'scrapy.spidermiddlewares.depth.DepthMiddleware',\n 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']\n2026-12-25 15:29:09 [scrapy.middleware] INFO: Enabled item pipelines:\n['tt_scrapy.pipenlines.pipline_tt_episode_list.TtEpisodeListPipeline']\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:60: ScrapyDeprecationWarning: DBPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.open_spider)\n\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:63: ScrapyDeprecationWarning: DBPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.close_spider)\n\n2026-12-25 15:29:09 [py.warnings] WARNING: /opt/code/tt_scrapy/.venv/lib/python3.14/site-packages/scrapy/pipelines/__init__.py:66: ScrapyDeprecationWarning: TtEpisodeListPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.\n  self._check_mw_method_spider_arg(mw.process_item)\n\n2026-12-25 15:29:09 [scrapy.core.engine] INFO: Spider opened\n2026-12-25 15:29:09 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)\n2026-12-25 15:29:09 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023\n2026-12-25 15:29:09 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 37917 (job 608407-6035d9eb066a460799ecd50bd9245264)\n2026-12-25 15:29:20 [scrapy.core.engine] INFO: Closing spider (finished)\n2026-12-25 15:29:20 [tt_episode_list_fill] INFO: spider closed, reason=finished\n2026-12-25 15:29:20 [scrapy.statscollectors] INFO: Dumping Scrapy stats:\n{'elapsed_time_seconds': 10.816260247025639,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 29, 20, 301714, tzinfo=datetime.timezone.utc),\n 'items_per_minute': 0.0,\n 'log_count/INFO': 5,\n 'memusage/max': 137797632,\n 'memusage/startup': 137797632,\n 'responses_per_minute': 0.0,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 29, 9, 485452, tzinfo=datetime.timezone.utc)}\n2026-12-25 15:29:20 [scrapy.core.engine] INFO: Spider closed (finished)"
+}

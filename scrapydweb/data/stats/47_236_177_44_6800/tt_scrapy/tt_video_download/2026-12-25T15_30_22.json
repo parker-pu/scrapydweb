@@ -1,0 +1,75 @@
+{
+    "crawler_engine": {},
+    "crawler_stats": {
+        "json_loads_error": "Expecting value: line 3 column 25 (char 100)",
+        "last_update_time": "2026-12-25 15:30:29",
+        "last_update_timestamp": 1798183829,
+        "source": "log",
+        "stats": "{'elapsed_time_seconds': 0.16551472997525707,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 30, 29, 44502, tzinfo=datetime.timezone.utc),\n 'items_per_minute': None,\n 'log_count/INFO': 10,\n 'memusage/max': 131829760,\n 'memusage/startup': 131829760,\n 'responses_per_minute': None,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 30, 28, 878986, tzinfo=datetime.timezone.utc)}"
+    },
+    "datas": [
+        [
+            "2026-12-25 15:30:28",
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "finish_reason": "N/A",
+    "first_log_time": "2026-12-25 15:30:28",
+    "first_log_timestamp": 1798183828,
+    "head": "2026-12-25 15:30:28 [scrapy.addons] INFO: Enabled addons:\n[]\n2026-12-25 15:30:28 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: tt_scrapy)\n2026-12-25 15:30:28 [scrapy.utils.log] INFO: Versions:\n{'lxml': '6.2.1',\n 'libxml2': '2.14.6',\n 'cssselect': '1.6.0',\n 'parsel': '1.12.1',\n 'w3lib': '2.6.0',\n 'Twisted': '26.10.0',\n 'Python': '3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]',\n 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',\n 'cryptography': '51.0.1',\n 'Platform': 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43'}\n2026-12-25 15:30:28 [scrapy.extensions.telnet] INFO: Telnet Password: 4a59cc795d0675ec\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled extensions:\n['scrapy.extensions.corestats.CoreStats',\n 'scrapy.extensions.logcount.LogCount',\n 'scrapy.extensions.telnet.TelnetConsole',\n 'scrapy.extensions.memusage.MemoryUsage',\n 'scrapy.extensions.logstats.LogStats',\n 'scrapy.extensions.remote_control.RemoteControl',\n 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']\n2026-12-25 15:30:28 [scrapy.crawler] INFO: Overridden settings:\n{'BOT_NAME': 'tt_scrapy',\n 'CONCURRENT_REQUESTS': 4,\n 'DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS': True,\n 'DOWNLOAD_DELAY': 1,\n 'DOWNLOAD_TIMEOUT': 120,\n 'DOWNLOAD_WARNSIZE': 0,\n 'FEED_EXPORT_ENCODING': 'utf-8',\n 'FEED_MODE': 'create',\n 'LOG_FILE': '/opt/code/tt_scrapy/logs/tt_scrapy/tt_video_download/2026-12-25T15_30_22.log',\n 'LOG_LEVEL': 'INFO',\n 'NEWSPIDER_MODULE': 'tt_scrapy.spiders',\n 'RESPONSE_MAX_ACTIVE_SIZE': 209715200,\n 'RETRY_HTTP_CODES': [500, 502, 503, 504, 408, 429],\n 'SPIDER_MODULES': ['tt_scrapy.spiders']}\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled downloader middlewares:\n['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',\n 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',\n 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',\n 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',\n 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',\n 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',\n 'scrapy.downloadermiddlewares.retry.RetryMiddleware',\n 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',\n 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',\n 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',\n 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',\n 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',\n 'scrapy.downloadermiddlewares.stats.DownloaderStats']\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled spider middlewares:\n['scrapy.spidermiddlewares.start.StartSpiderMiddleware',\n 'scrapy.spidermiddlewares.referer.RefererMiddleware',\n 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',\n 'scrapy.spidermiddlewares.depth.DepthMiddleware',\n 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled item pipelines:\n[]\n2026-12-25 15:30:28 [scrapy.core.engine] INFO: Spider opened\n2026-12-25 15:30:28 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)\n2026-12-25 15:30:28 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023\n2026-12-25 15:30:28 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 38851 (job 610799-7355dfd6555346938c0629c6f072b7d4)\n2026-12-25 15:30:28 [tt_video_download] INFO: target countries=['BR', 'CA', 'EG', 'ID', 'JP', 'KR', 'MX', 'NZ', 'SA', 'TH', 'US', 'VN'], batch_size=20\n2026-12-25 15:30:28 [tt_video_download] INFO: cookie ready, len=23\n2026-12-25 15:30:29 [tt_video_download] INFO: start batch pending, len=0\n2026-12-25 15:30:29 [tt_video_download] INFO: no pending records, exit\n2026-12-25 15:30:29 [scrapy.core.engine] INFO: Closing spider (finished)\n2026-12-25 15:30:29 [tt_video_download] INFO: video download spider closed\n2026-12-25 15:30:29 [tt_video_download] INFO: spider closed, reason=finished\n2026-12-25 15:30:29 [scrapy.statscollectors] INFO: Dumping Scrapy stats:\n{'elapsed_time_seconds': 0.16551472997525707,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 30, 29, 44502, tzinfo=datetime.timezone.utc),\n 'items_per_minute': None,\n 'log_count/INFO': 10,\n 'memusage/max': 131829760,\n 'memusage/startup': 131829760,\n 'responses_per_minute': None,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 30, 28, 878986, tzinfo=datetime.timezone.utc)}\n2026-12-25 15:30:29 [scrapy.core.engine] INFO: Spider closed (finished)",
+    "items": 0,
+    "last_update_time": "2026-12-25 15:44:06",
+    "last_update_timestamp": 1798184646,
+    "latest_crawl_timestamp": 0,
+    "latest_log_time": "2026-12-25 15:30:29",
+    "latest_log_timestamp": 1798183829,
+    "latest_matches": {
+        "latest_crawl": "",
+        "latest_duplicate": "",
+        "latest_item": "",
+        "latest_offsite": "",
+        "latest_scrape": "",
+        "latest_stat": "2026-12-25 15:30:28 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)",
+        "resuming_crawl": "",
+        "scrapy_version": "2.20.0",
+        "telnet_console": "127.0.0.1:6023",
+        "telnet_password": "4a59cc795d0675ec",
+        "telnet_username": ""
+    },
+    "latest_scrape_timestamp": 0,
+    "log_categories": {
+        "critical_logs": {
+            "count": 0,
+            "details": []
+        },
+        "error_logs": {
+            "count": 0,
+            "details": []
+        },
+        "ignore_logs": {
+            "count": 0,
+            "details": []
+        },
+        "redirect_logs": {
+            "count": 0,
+            "details": []
+        },
+        "retry_logs": {
+            "count": 0,
+            "details": []
+        },
+        "warning_logs": {
+            "count": 0,
+            "details": []
+        }
+    },
+    "logparser_version": "0.8.4",
+    "pages": 0,
+    "runtime": "0:00:01",
+    "shutdown_reason": "N/A",
+    "status": "ok",
+    "tail": "2026-12-25 15:30:28 [scrapy.addons] INFO: Enabled addons:\n[]\n2026-12-25 15:30:28 [scrapy.utils.log] INFO: Scrapy 2.20.0 started (bot: tt_scrapy)\n2026-12-25 15:30:28 [scrapy.utils.log] INFO: Versions:\n{'lxml': '6.2.1',\n 'libxml2': '2.14.6',\n 'cssselect': '1.6.0',\n 'parsel': '1.12.1',\n 'w3lib': '2.6.0',\n 'Twisted': '26.10.0',\n 'Python': '3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]',\n 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',\n 'cryptography': '51.0.1',\n 'Platform': 'Linux-7.0.0-44-generic-x86_64-with-glibc2.43'}\n2026-12-25 15:30:28 [scrapy.extensions.telnet] INFO: Telnet Password: 4a59cc795d0675ec\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled extensions:\n['scrapy.extensions.corestats.CoreStats',\n 'scrapy.extensions.logcount.LogCount',\n 'scrapy.extensions.telnet.TelnetConsole',\n 'scrapy.extensions.memusage.MemoryUsage',\n 'scrapy.extensions.logstats.LogStats',\n 'scrapy.extensions.remote_control.RemoteControl',\n 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']\n2026-12-25 15:30:28 [scrapy.crawler] INFO: Overridden settings:\n{'BOT_NAME': 'tt_scrapy',\n 'CONCURRENT_REQUESTS': 4,\n 'DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS': True,\n 'DOWNLOAD_DELAY': 1,\n 'DOWNLOAD_TIMEOUT': 120,\n 'DOWNLOAD_WARNSIZE': 0,\n 'FEED_EXPORT_ENCODING': 'utf-8',\n 'FEED_MODE': 'create',\n 'LOG_FILE': '/opt/code/tt_scrapy/logs/tt_scrapy/tt_video_download/2026-12-25T15_30_22.log',\n 'LOG_LEVEL': 'INFO',\n 'NEWSPIDER_MODULE': 'tt_scrapy.spiders',\n 'RESPONSE_MAX_ACTIVE_SIZE': 209715200,\n 'RETRY_HTTP_CODES': [500, 502, 503, 504, 408, 429],\n 'SPIDER_MODULES': ['tt_scrapy.spiders']}\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled downloader middlewares:\n['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',\n 'scrapy.downloadermiddlewares.uriuserinfo.UriUserInfoMiddleware',\n 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',\n 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',\n 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',\n 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',\n 'scrapy.downloadermiddlewares.retry.RetryMiddleware',\n 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',\n 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',\n 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',\n 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',\n 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',\n 'scrapy.downloadermiddlewares.stats.DownloaderStats']\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled spider middlewares:\n['scrapy.spidermiddlewares.start.StartSpiderMiddleware',\n 'scrapy.spidermiddlewares.referer.RefererMiddleware',\n 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',\n 'scrapy.spidermiddlewares.depth.DepthMiddleware',\n 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']\n2026-12-25 15:30:28 [scrapy.middleware] INFO: Enabled item pipelines:\n[]\n2026-12-25 15:30:28 [scrapy.core.engine] INFO: Spider opened\n2026-12-25 15:30:28 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)\n2026-12-25 15:30:28 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023\n2026-12-25 15:30:28 [scrapy.extensions.remote_control] INFO: Remote control HTTP server listening on port 38851 (job 610799-7355dfd6555346938c0629c6f072b7d4)\n2026-12-25 15:30:28 [tt_video_download] INFO: target countries=['BR', 'CA', 'EG', 'ID', 'JP', 'KR', 'MX', 'NZ', 'SA', 'TH', 'US', 'VN'], batch_size=20\n2026-12-25 15:30:28 [tt_video_download] INFO: cookie ready, len=23\n2026-12-25 15:30:29 [tt_video_download] INFO: start batch pending, len=0\n2026-12-25 15:30:29 [tt_video_download] INFO: no pending records, exit\n2026-12-25 15:30:29 [scrapy.core.engine] INFO: Closing spider (finished)\n2026-12-25 15:30:29 [tt_video_download] INFO: video download spider closed\n2026-12-25 15:30:29 [tt_video_download] INFO: spider closed, reason=finished\n2026-12-25 15:30:29 [scrapy.statscollectors] INFO: Dumping Scrapy stats:\n{'elapsed_time_seconds': 0.16551472997525707,\n 'finish_reason': 'finished',\n 'finish_reason_error': False,\n 'finish_time': datetime.datetime(2026, 12, 25, 7, 30, 29, 44502, tzinfo=datetime.timezone.utc),\n 'items_per_minute': None,\n 'log_count/INFO': 10,\n 'memusage/max': 131829760,\n 'memusage/startup': 131829760,\n 'responses_per_minute': None,\n 'start_time': datetime.datetime(2026, 12, 25, 7, 30, 28, 878986, tzinfo=datetime.timezone.utc)}\n2026-12-25 15:30:29 [scrapy.core.engine] INFO: Spider closed (finished)"
+}

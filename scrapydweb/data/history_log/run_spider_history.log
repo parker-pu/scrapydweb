@@ -1,0 +1,26 @@
+################################################## 2026-12-25 15:30:22 <run>
+['47.236.177.44:6800']
+curl http://47.236.177.44:6800/schedule.json -d project=tt_scrapy -d spider=tt_video_download -d jobid=2026-12-25T15_30_22
+{
+    "auth": null,
+    "jobid": "2026-12-25T15_30_22",
+    "node_name": "iZt4nbvodrvjpfoxfg7c6pZ",
+    "status": "ok",
+    "status_code": 200,
+    "url": "http://47.236.177.44:6800/schedule.json",
+    "when": "2026-12-25 15:30:22"
+}
+################################################## 2026-12-25 15:29:04 <run>
+['47.236.177.44:6800']
+curl http://47.236.177.44:6800/schedule.json -d project=tt_scrapy -d spider=tt_episode_list_fill -d jobid=2026-12-25T15_29_03
+{
+    "auth": null,
+    "jobid": "2026-12-25T15_29_03",
+    "node_name": "iZt4nbvodrvjpfoxfg7c6pZ",
+    "status": "ok",
+    "status_code": 200,
+    "url": "http://47.236.177.44:6800/schedule.json",
+    "when": "2026-12-25 15:29:04"
+}
+##################################################
+/Users/parker/code/scrapydweb/scrapydweb/data/history_log/run_spider_history.log
